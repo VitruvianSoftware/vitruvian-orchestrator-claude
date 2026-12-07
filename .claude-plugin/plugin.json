@@ -1,0 +1,24 @@
+{
+  "name": "vitruvian-orchestrator",
+  "version": "0.2.1",
+  "description": "Lead orchestrator skill plus a live panel: task board, burn-down, agents and spend for multi-agent work in Claude Code.",
+  "icon": "./icon.svg",
+  "author": {
+    "name": "VitruvianSoftware",
+    "url": "https://github.com/VitruvianSoftware"
+  },
+  "types": "./types/index.d.ts",
+  "repository": "https://github.com/VitruvianSoftware/vitruvian-orchestrator-claude",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "orchestration",
+    "routing",
+    "claude-code"
+  ],
+  "x-vitruvian": {
+    "ecosystems": [
+      "claude-code"
+    ]
+  }
+}
